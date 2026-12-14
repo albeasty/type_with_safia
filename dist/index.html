@@ -10,7 +10,7 @@
 <link rel="preload" href="./nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-<link rel="stylesheet" href="./style.css?v=8">
+<link rel="stylesheet" href="./style.css?v=9">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><div class="horizon"></div><div class="balloon"></div></div>
@@ -29,7 +29,7 @@
     <div class="toolbar">
       <div class="modes" role="group" aria-label="Вид задания">
         <button id="lettersButton" data-mode="letters" aria-pressed="false"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m8 16 3.5-8h1l3.5 8m-6.5-2.5h5"/></svg>Буквы</button>
-        <button id="pairsButton" data-mode="pairs" aria-pressed="false"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="6" width="9" height="12" rx="2"/><rect x="14" y="6" width="9" height="12" rx="2"/><path d="M5 14h1m12 0h1"/></svg>Сочетания</button>
+        <button id="pairsButton" data-mode="pairs" aria-pressed="false"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="6" width="9" height="12" rx="2"/><rect x="14" y="6" width="9" height="12" rx="2"/><path d="M5 14h1m12 0h1"/></svg>Слоги</button>
         <button id="wordsButton" data-mode="words" aria-pressed="false"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Слова</button>
         <button id="phrasesButton" data-mode="phrases" aria-pressed="false"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-7l-6 3v-4q-2-1-2-4V8a5 5 0 0 1 5-5Z"/><path d="M7 9h10M7 13h6"/></svg>Фразы</button>
       </div>
@@ -42,6 +42,7 @@
     <div class="exercise-card">
       <div class="exercise-top">
         <span id="taskCount">Задание 1 из 8</span>
+        <span id="credit" hidden></span>
         <div class="progress-track" aria-hidden="true"><span id="progressFill"><img src="./plane.svg" alt=""></span></div>
         <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path fill="#FFD04D" stroke="#E99A15" stroke-width="1.5" d="m10.8 2.6-2.6 5.2-5.5.8q-2 .3-.6 1.9L6 14.4l-1 5.7q-.2 2 1.7 1.1l5.3-2.7 5.3 2.7q1.9.9 1.7-1.1l-1-5.7 3.9-3.9q1.4-1.6-.6-1.9l-5.5-.8-2.6-5.2q-1.2-2-2.4 0Z"/><path d="m10 9 1.9-3.5" stroke="#fff4aa" stroke-width="1.4"/></svg>
       </div>
@@ -75,6 +76,6 @@
   <p id="storageNotice" class="notice" role="status" hidden></p>
 </main>
 <dialog id="appearanceDialog" aria-labelledby="appearanceTitle"><div class="dialog-heading"><h2 id="appearanceTitle">Настройки</h2><button class="quiet" data-close="appearanceDialog">Закрыть</button></div><div id="appearanceBody"></div><button class="primary full" data-close="appearanceDialog">Готово</button></dialog>
-<dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-heading"><h2 id="helpTitle">Занятия на iPad</h2><button class="quiet" data-close="helpDialog">Закрыть</button></div><ol class="help-list"><li>Откройте ссылку тренажёра в Safari.</li><li>Подключите внешнюю клавиатуру и включите русскую раскладку.</li><li>Поставьте iPad удобно и выберите размер букв в разделе «Настройки».</li><li>Сразу печатайте на клавиатуре или нажмите «Начать занятие». Значок динамика рядом с заданием читает его вслух.</li></ol><h3>Без интернета</h3><p>Один раз откройте сайт с интернетом и дождитесь надписи «Доступно офлайн». Добавьте его на главный экран. После этого упражнения и мягкие звуки доступны без сети. Safari может удалить данные при очистке или нехватке места. Озвучивание зависит от установленного русского голоса.</p><h3>Значок на главном экране</h3><p>В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить».</p><p class="note">Прогресс хранится в этом браузере на этом устройстве. Он не переносится автоматически на другой iPad, ноутбук или отдельный режим приложения. Очистка данных браузера может удалить результаты.</p><p>Если глаза устали или появилась боль, остановите занятие. Комфортные условия подбирайте индивидуально.</p></dialog>
-<script src="./app.js?v=8" type="module"></script>
+<dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-heading"><h2 id="helpTitle">Занятия на iPad</h2><button class="quiet" data-close="helpDialog">Закрыть</button></div><ol class="help-list"><li>Откройте ссылку тренажёра в Safari.</li><li>Подключите внешнюю клавиатуру и включите русскую раскладку.</li><li>Поставьте iPad удобно и выберите размер букв в разделе «Настройки».</li><li>Сразу печатайте на клавиатуре или нажмите «Начать занятие». Для большой буквы удерживайте Shift. Для маленькой отпустите Shift. Значок динамика рядом с заданием читает его вслух.</li></ol><h3>Без интернета</h3><p>Один раз откройте сайт с интернетом и дождитесь надписи «Доступно офлайн». Добавьте его на главный экран. После этого упражнения и мягкие звуки доступны без сети. Safari может удалить данные при очистке или нехватке места. Озвучивание зависит от установленного русского голоса.</p><h3>Значок на главном экране</h3><p>В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить».</p><p class="note">Прогресс хранится в этом браузере на этом устройстве. Он не переносится автоматически на другой iPad, ноутбук или отдельный режим приложения. Очистка данных браузера может удалить результаты.</p><p>Если глаза устали или появилась боль, остановите занятие. Комфортные условия подбирайте индивидуально.</p></dialog>
+<script src="./app.js?v=9" type="module"></script>
 </body></html>
