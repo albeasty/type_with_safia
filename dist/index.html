@@ -10,7 +10,7 @@
 <link rel="preload" href="./nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-<link rel="stylesheet" href="./style.css?v=9">
+<link rel="stylesheet" href="./style.css?v=10">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><div class="horizon"></div><div class="balloon"></div></div>
@@ -41,6 +41,18 @@
     </div>
     <div class="exercise-card">
       <div class="exercise-top">
+        <label class="duration" id="durationPicker">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5"/><path d="M12 8v5l3 2M10 1.5h4M18 6l2-2"/></svg>
+          <select id="duration" aria-label="Длительность занятия">
+            <option value="-1">По заданиям</option>
+            <option value="0">Без лимита</option>
+            <option value="1">1 минута</option>
+            <option value="2">2 минуты</option>
+            <option value="5">5 минут</option>
+            <option value="10">10 минут</option>
+          </select>
+        </label>
+        <span id="clock" role="timer" hidden></span>
         <span id="taskCount">Задание 1 из 8</span>
         <span id="credit" hidden></span>
         <div class="progress-track" aria-hidden="true"><span id="progressFill"><img src="./plane.svg" alt=""></span></div>
@@ -76,6 +88,6 @@
   <p id="storageNotice" class="notice" role="status" hidden></p>
 </main>
 <dialog id="appearanceDialog" aria-labelledby="appearanceTitle"><div class="dialog-heading"><h2 id="appearanceTitle">Настройки</h2><button class="quiet" data-close="appearanceDialog">Закрыть</button></div><div id="appearanceBody"></div><button class="primary full" data-close="appearanceDialog">Готово</button></dialog>
-<dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-heading"><h2 id="helpTitle">Занятия на iPad</h2><button class="quiet" data-close="helpDialog">Закрыть</button></div><ol class="help-list"><li>Откройте ссылку тренажёра в Safari.</li><li>Подключите внешнюю клавиатуру и включите русскую раскладку.</li><li>Поставьте iPad удобно и выберите размер букв в разделе «Настройки».</li><li>Сразу печатайте на клавиатуре или нажмите «Начать занятие». Для большой буквы удерживайте Shift. Для маленькой отпустите Shift. Значок динамика рядом с заданием читает его вслух.</li></ol><h3>Без интернета</h3><p>Один раз откройте сайт с интернетом и дождитесь надписи «Доступно офлайн». Добавьте его на главный экран. После этого упражнения и мягкие звуки доступны без сети. Safari может удалить данные при очистке или нехватке места. Озвучивание зависит от установленного русского голоса.</p><h3>Значок на главном экране</h3><p>В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить».</p><p class="note">Прогресс хранится в этом браузере на этом устройстве. Он не переносится автоматически на другой iPad, ноутбук или отдельный режим приложения. Очистка данных браузера может удалить результаты.</p><p>Если глаза устали или появилась боль, остановите занятие. Комфортные условия подбирайте индивидуально.</p></dialog>
-<script src="./app.js?v=9" type="module"></script>
+<dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-heading"><h2 id="helpTitle">Занятия на iPad</h2><button class="quiet" data-close="helpDialog">Закрыть</button></div><ol class="help-list"><li>Откройте ссылку тренажёра в Safari.</li><li>Подключите внешнюю клавиатуру и включите русскую раскладку.</li><li>Поставьте iPad удобно и выберите размер букв в разделе «Настройки».</li><li>Сразу печатайте на клавиатуре или нажмите «Начать занятие». Для большой буквы удерживайте Shift. Для маленькой отпустите Shift. Установите время до начала занятия. Отсчёт идёт с первого ввода, пауза не учитывается. В разделе «Фразы» после точки нажмите пробел и продолжайте печатать. Значок динамика рядом с заданием читает его вслух.</li></ol><h3>Без интернета</h3><p>Один раз откройте сайт с интернетом и дождитесь надписи «Доступно офлайн». Добавьте его на главный экран. После этого упражнения и мягкие звуки доступны без сети. Safari может удалить данные при очистке или нехватке места. Озвучивание зависит от установленного русского голоса.</p><h3>Значок на главном экране</h3><p>В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить».</p><p class="note">Прогресс хранится в этом браузере на этом устройстве. Он не переносится автоматически на другой iPad, ноутбук или отдельный режим приложения. Очистка данных браузера может удалить результаты.</p><p>Если глаза устали или появилась боль, остановите занятие. Комфортные условия подбирайте индивидуально.</p></dialog>
+<script src="./app.js?v=10" type="module"></script>
 </body></html>
