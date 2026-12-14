@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 178">
+<defs><linearGradient id="amber" x2=".3" y2="1"><stop stop-color="#FFD960"/><stop offset="1" stop-color="#FF942C"/></linearGradient>
+<linearGradient id="lemon" x2=".35" y2="1"><stop stop-color="#FFF5A0"/><stop offset=".58" stop-color="#FFDA54"/><stop offset="1" stop-color="#FFB731"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2=".9" y2=".3"><stop stop-color="#fff" stop-opacity=".37"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fb7726" stop-opacity=".2"/></linearGradient></defs>
+<g transform="rotate(-9 70 89)">
+<path stroke="#886046" stroke-width="3" d="m58 132 5 23m18-23-5 23"/>
+<path fill="#BF6841" d="M58 151h24l-2 15q-1 4-5 4H65q-4 0-5-4Z"/>
+<path fill="#F59544" d="M59 151h16l-1 16H61Z"/><rect x="56" y="149" width="28" height="6" rx="2" fill="#995637"/>
+<path fill="url(#amber)" d="M70 7C34 7 7 30 7 64c0 25 25 47 49 72h28c24-25 49-47 49-72C133 30 106 7 70 7"/>
+<path fill="url(#lemon)" d="M70 7C43 7 24 31 24 64q0 25 36 72h20q36-47 36-72C116 31 97 7 70 7"/>
+<path fill="url(#amber)" d="M70 7C55 7 47 32 47 64q0 25 18 72h10q18-47 18-72C93 32 85 7 70 7"/>
+<path fill="url(#shade)" d="M70 7C34 7 7 30 7 64c0 25 25 47 49 72h28c24-25 49-47 49-72C133 30 106 7 70 7"/>
+<path fill="#FFE6A4" d="M11 84Q71 103 129 84l-6 10q-56 17-106 0Z" opacity=".6"/>
+<path fill="#D17932" d="M52 131q17 3 36 0l-5 7H57Z"/>
+</g></svg>
